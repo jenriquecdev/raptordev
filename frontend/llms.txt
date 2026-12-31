@@ -1,0 +1,115 @@
+# RAPTOR DEV
+
+> Estudio de desarrollo web y software a medida en Guayaquil, Ecuador. Crea landing pages, páginas web, catálogos digitales y sistemas internos con código propio, sin plantillas.
+
+- Sitio: https://www.raptordevecu.com/
+- Correo: contacto@raptordevecu.com
+- WhatsApp y teléfono: +593 95 919 7488
+- Ubicación: Guayaquil, Ecuador
+- Tiempo de respuesta: menos de 2 horas
+
+## Servicios
+
+- [Landing pages](https://www.raptordevecu.com/servicios/landing-pages): Una página con un solo objetivo: que el visitante te escriba o te compre.
+- [Páginas web](https://www.raptordevecu.com/servicios/paginas-web): El sitio completo de tu empresa o institución, conectado a tus procesos.
+- [Catálogos digitales](https://www.raptordevecu.com/servicios/catalogos-digitales): Tus productos ordenados y listos para recibir pedidos por WhatsApp.
+- [Software a medida](https://www.raptordevecu.com/servicios/software-a-medida): ERP, CRM, portales y APIs hechos para la forma en que trabaja tu equipo.
+- [Comparación de servicios](https://www.raptordevecu.com/servicios): cuándo conviene cada uno. Incluye APIs y microservicios, optimización de sitios lentos y módulos WiFi Security.
+
+## Cuándo conviene cada servicio
+
+| Servicio | Conviene cuando | Incluye |
+|---|---|---|
+| Landing page | Lanzas una campaña o un producto | Una página, un objetivo, contacto por WhatsApp |
+| Página web | Necesitas presencia completa y que te encuentren | Varias secciones, base de datos, admisión o venta |
+| Catálogo digital | Vendes conversando y envías precios en PDF | Productos, filtros, cantidades y pedido por WhatsApp |
+| Software a medida | Tu equipo repite trabajo entre hojas y programas | ERP, CRM, portales, APIs e integraciones |
+
+## Tecnologías
+
+Python, FastAPI, Node.js, PostgreSQL, MySQL, Oracle, HTML, CSS y JavaScript. Desarrollo según las directrices de seguridad de OWASP.
+
+## Condiciones
+
+- Propuesta con alcance, cronograma y requerimientos, válida por 15 días hábiles.
+- Pago: 50 % de anticipo y 50 % contra entrega, salvo acuerdo distinto por contrato.
+- Garantía técnica de 30 días calendario.
+- Con el pago completo, el cliente adquiere los derechos de uso y explotación del software hecho a su medida.
+
+## Páginas
+
+- [Proyectos](https://www.raptordevecu.com/proyectos): tres demostraciones interactivas con datos ficticios. No representan clientes reales.
+- [Proceso](https://www.raptordevecu.com/proceso): etapas, pagos y garantía.
+- [Nosotros](https://www.raptordevecu.com/nosotros): principios y tecnología.
+- [Preguntas frecuentes](https://www.raptordevecu.com/preguntas-frecuentes): costos, plazos y propiedad del código.
+- [Contacto](https://www.raptordevecu.com/contacto): formulario, WhatsApp y correo.
+
+## Preguntas frecuentes
+
+### ¿Cuánto cuesta una página web en Ecuador?
+
+No hay un precio único. Depende de cuántas páginas necesitas, si los textos y fotos están listos, qué se conecta (pagos, bases de datos, WhatsApp) y qué funciones se crean a medida. Con esa información, RAPTOR DEV prepara una propuesta con alcance, cronograma y requerimientos, válida por 15 días hábiles.
+
+### ¿Cómo se paga el proyecto?
+
+El desarrollo empieza con un anticipo del 50 %. El otro 50 % se paga contra entrega, después de verificar que el proyecto funciona en el servidor. El contrato puede acordar otra forma de pago.
+
+### ¿Qué pasa si quiero añadir algo a mitad del proyecto?
+
+Se puede. Lo que no estaba en la propuesta inicial se cotiza aparte, con su propio tiempo de entrega, para que sepas cuánto cuesta y cuánto suma antes de aprobarlo.
+
+### ¿Cuánto tarda en estar lista una página web?
+
+El plazo queda escrito en el cronograma de la propuesta. Una landing page toma menos que un sitio completo, y un sistema a medida se entrega por etapas. Lo que más retrasa un proyecto suele ser esperar textos, fotos o accesos, así que conviene tenerlos listos.
+
+### ¿En cuánto tiempo responden?
+
+En menos de 2 horas, por WhatsApp o correo.
+
+### ¿Qué es una landing page y cuándo la necesito?
+
+Es una sola página con un solo objetivo, por ejemplo recibir mensajes, reservas o compras. Conviene cuando inviertes en anuncios, lanzas un producto o quieres medir una campaña, porque quita todo lo que distrae de esa acción.
+
+### ¿Qué diferencia hay entre una landing page y una página web?
+
+La landing page tiene una página y una meta. La página web completa reúne varias secciones: quiénes son, qué ofrecen, noticias, contacto. La primera sirve para una campaña; la segunda, para presentar a la empresa y que la encuentren en buscadores. Se pueden usar juntas.
+
+### ¿Usan plantillas?
+
+No. RAPTOR DEV escribe código propio para cada proyecto. Eso evita cargar funciones que nadie usa, hace la página más ligera y permite modificar cualquier parte.
+
+### ¿La página funcionará bien en celulares?
+
+Sí. Diseñamos primero para el celular y después para pantallas grandes. Revisamos que los textos se lean, que los botones se toquen con facilidad y que nada se mueva mientras carga.
+
+### ¿Qué es un catálogo digital?
+
+Es una página donde tus clientes ven productos, precios y categorías, eligen cantidades y te envían el pedido por WhatsApp. Reemplaza al PDF que hay que reenviar cada vez que cambia un precio.
+
+### ¿Me conviene un catálogo digital o una tienda en línea?
+
+El catálogo conviene si cierras las ventas conversando y coordinas el pago y la entrega por WhatsApp. La tienda en línea conviene si quieres cobrar automáticamente y manejar inventario. Puedes empezar con el catálogo y sumar pagos después.
+
+### ¿Necesito una pasarela de pago para tener un catálogo?
+
+No. El catálogo arma el pedido y lo envía por WhatsApp; tú coordinas el cobro como ya lo haces. Si más adelante quieres cobrar en línea, se integra una pasarela.
+
+### ¿Cuándo conviene un software a medida?
+
+Cuando tu equipo copia datos de una hoja a otra, usa varios programas que no se hablan o adapta su trabajo a un sistema que no encaja. Si una herramienta existente cubre bien lo que haces, suele ser mejor usarla, y te lo diremos.
+
+### ¿Con qué tecnologías trabajan?
+
+Python y FastAPI o Node.js para el backend; PostgreSQL, MySQL u Oracle para los datos; y HTML, CSS y JavaScript nativos para la interfaz. Elegimos según el proyecto y lo dejamos documentado.
+
+### ¿Se puede conectar con los sistemas que ya uso?
+
+Sí, si tu sistema ofrece una API o acceso a su base de datos. Conectamos bases de datos, pasarelas de pago y WhatsApp. Antes de cotizar revisamos qué permite cada sistema.
+
+### ¿De quién es el código al terminar?
+
+Con el pago completo adquieres los derechos de uso y explotación del software, el código y las bases de datos hechas para ti. Las librerías de código abierto conservan su propia licencia.
+
+### ¿Qué cubre la garantía?
+
+Durante 30 días calendario después de la entrega corregimos sin costo cualquier falla o error frente a lo pactado. No cubre cambios hechos por terceros ni problemas del proveedor de hosting.

@@ -1,6 +1,13 @@
-from datetime import datetime
-from sqlalchemy import Column, Integer, String, DateTime
-from database import Base  # <-- Sin el punto al inicio
+from datetime import datetime, timezone
+
+from sqlalchemy import Column, DateTime, Integer, String, Text
+
+from database import Base
+
+
+def ahora_utc() -> datetime:
+    return datetime.now(timezone.utc).replace(tzinfo=None)
+
 
 class ContactoModel(Base):
     __tablename__ = "contactos"
@@ -9,4 +16,7 @@ class ContactoModel(Base):
     nombre = Column(String(60), nullable=False)
     email = Column(String(100), nullable=False)
     whatsapp = Column(String(20), nullable=False)
-    fecha_registro = Column(DateTime, default=datetime.utcnow)
+    # Admiten vacío: las solicitudes antiguas no tienen estos datos
+    servicio = Column(String(60), nullable=True)
+    mensaje = Column(Text, nullable=True)
+    fecha_registro = Column(DateTime, default=ahora_utc)

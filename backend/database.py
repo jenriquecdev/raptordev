@@ -1,24 +1,16 @@
-import urllib.parse
 from sqlalchemy import create_engine
-from sqlalchemy.orm import sessionmaker
-from sqlalchemy.orm import DeclarativeBase
+from sqlalchemy.orm import DeclarativeBase, sessionmaker
 
-DB_USER = "root"
-DB_PASSWORD = "100Contrasena89@"
-DB_HOST = "localhost"
-DB_PORT = "3306"
-DB_NAME = "raptor_dev_db"
+from config import url_base_datos
 
-# Codifica la contraseña de forma segura para que la '@' no afecte la URL
-encoded_password = urllib.parse.quote_plus(DB_PASSWORD)
-
-SQLALCHEMY_DATABASE_URL = f"mysql+pymysql://{DB_USER}:{encoded_password}@{DB_HOST}:{DB_PORT}/{DB_NAME}"
-
-engine = create_engine(SQLALCHEMY_DATABASE_URL)
+# pool_pre_ping: MySQL cierra las conexiones inactivas y sin esto fallaría la primera solicitud del día
+engine = create_engine(url_base_datos(), pool_pre_ping=True)
 SessionLocal = sessionmaker(autocommit=False, autoflush=False, bind=engine)
+
 
 class Base(DeclarativeBase):
     pass
+
 
 def get_db():
     db = SessionLocal()
