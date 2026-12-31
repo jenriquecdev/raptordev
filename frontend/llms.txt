@@ -10,11 +10,11 @@
 
 ## Servicios
 
-- [Landing pages](https://www.raptordevecu.com/servicios/landing-pages.html): Una página con un solo objetivo: que el visitante te escriba o te compre.
-- [Páginas web](https://www.raptordevecu.com/servicios/paginas-web.html): El sitio completo de tu empresa o institución, conectado a tus procesos.
-- [Catálogos digitales](https://www.raptordevecu.com/servicios/catalogos-digitales.html): Tus productos ordenados y listos para recibir pedidos por WhatsApp.
-- [Software a medida](https://www.raptordevecu.com/servicios/software-a-medida.html): ERP, CRM, portales y APIs hechos para la forma en que trabaja tu equipo.
-- [Comparación de servicios](https://www.raptordevecu.com/servicios.html): cuándo conviene cada uno. Incluye APIs y microservicios, optimización de sitios lentos y módulos WiFi Security.
+- [Landing pages](https://www.raptordevecu.com/servicios/landing-pages): Una página con un solo objetivo: que el visitante te escriba o te compre.
+- [Páginas web](https://www.raptordevecu.com/servicios/paginas-web): El sitio completo de tu empresa o institución, conectado a tus procesos.
+- [Catálogos digitales](https://www.raptordevecu.com/servicios/catalogos-digitales): Tus productos ordenados y listos para recibir pedidos por WhatsApp.
+- [Software a medida](https://www.raptordevecu.com/servicios/software-a-medida): ERP, CRM, portales y APIs hechos para la forma en que trabaja tu equipo.
+- [Comparación de servicios](https://www.raptordevecu.com/servicios): cuándo conviene cada uno. Incluye APIs y microservicios, optimización de sitios lentos y módulos WiFi Security.
 
 ## Cuándo conviene cada servicio
 
@@ -38,11 +38,11 @@ Python, FastAPI, Node.js, PostgreSQL, MySQL, Oracle, HTML, CSS y JavaScript. Des
 
 ## Páginas
 
-- [Proyectos](https://www.raptordevecu.com/proyectos.html): tres demostraciones interactivas con datos ficticios. No representan clientes reales.
-- [Proceso](https://www.raptordevecu.com/proceso.html): etapas, pagos y garantía.
-- [Nosotros](https://www.raptordevecu.com/nosotros.html): principios y tecnología.
-- [Preguntas frecuentes](https://www.raptordevecu.com/preguntas-frecuentes.html): costos, plazos y propiedad del código.
-- [Contacto](https://www.raptordevecu.com/contacto.html): formulario, WhatsApp y correo.
+- [Proyectos](https://www.raptordevecu.com/proyectos): tres demostraciones interactivas con datos ficticios. No representan clientes reales.
+- [Proceso](https://www.raptordevecu.com/proceso): etapas, pagos y garantía.
+- [Nosotros](https://www.raptordevecu.com/nosotros): principios y tecnología.
+- [Preguntas frecuentes](https://www.raptordevecu.com/preguntas-frecuentes): costos, plazos y propiedad del código.
+- [Contacto](https://www.raptordevecu.com/contacto): formulario, WhatsApp y correo.
 
 ## Preguntas frecuentes
 
