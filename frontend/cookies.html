@@ -1,56 +1,169 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-EC">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Política de Cookies | Raptor Devs</title>
-    <!-- Evitamos indexar páginas legales secundarias -->
+    <title>Política de cookies | RAPTOR DEV</title>
+    <meta name="description" content="Qué cookies usa el sitio de RAPTOR DEV y cómo controlarlas.">
     <meta name="robots" content="noindex, follow">
-    <link rel="stylesheet" href="styles.css">
+    <link rel="canonical" href="https://www.raptordevecu.com/cookies.html">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Política de cookies | RAPTOR DEV">
+    <meta property="og:description" content="Qué cookies usa el sitio de RAPTOR DEV y cómo controlarlas.">
+    <meta property="og:url" content="https://www.raptordevecu.com/cookies.html">
+    <meta property="og:image" content="https://www.raptordevecu.com/assets/social/inicio.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="theme-color" content="#071a1a">
+    <link rel="icon" href="/favicon.ico" sizes="32x32">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <link rel="stylesheet" href="/fonts/fonts.css">
+    <link rel="stylesheet" href="/styles.css">
+    <link rel="stylesheet" href="/motion.css">
+    <!-- Las fuentes se activan antes del primer pintado. Con la transición de zarpazo, el titular no la repite. -->
+    <script>
+        ['400 1em "Instrument Sans"', '700 1em "Familjen Grotesk"'].forEach((f) => document.fonts.load(f));
+        addEventListener('pagereveal', (e) => e.viewTransition && document.documentElement.classList.add('came-by-claw'));
+    </script>
+    <script src="/claw.js" defer></script>
+    <script src="/main.js" defer></script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "ProfessionalService", "@id": "https://www.raptordevecu.com/#empresa", "name": "RAPTOR DEV", "url": "https://www.raptordevecu.com/", "logo": "https://www.raptordevecu.com/assets/icon-512.png", "image": "https://www.raptordevecu.com/assets/social/inicio.png", "description": "Estudio de desarrollo web y software a medida en Guayaquil, Ecuador. Landing pages, páginas web, catálogos digitales y sistemas internos con código propio.", "email": "contacto@raptordevecu.com", "telephone": "+593959197488", "address": {"@type": "PostalAddress", "addressLocality": "Guayaquil", "addressCountry": "EC"}, "areaServed": {"@type": "Country", "name": "Ecuador"}, "contactPoint": {"@type": "ContactPoint", "contactType": "ventas", "telephone": "+593959197488", "email": "contacto@raptordevecu.com", "availableLanguage": "es"}, "knowsAbout": ["Desarrollo web", "Landing pages", "Catálogos digitales", "Software a medida", "APIs", "FastAPI", "Python"]}]}</script>
 </head>
 <body>
-    <nav class="global-nav">
-        <div class="nav-content">
-            <a href="/" class="logo">
-                <img src="logo/logo 3 web.webp" alt="Raptor Devs Logo" height="50">
-            </a>
-            <a href="index.html" class="btn-pill-small">Volver al Inicio</a>
+    <a href="#contenido" class="skip-link">Saltar al contenido</a>
+    <div id="reading-progress" aria-hidden="true"></div>
+
+    <header class="site-header on-ink">
+        <div class="wrap header-inner">
+            <a href="/" class="logo" aria-label="RAPTOR DEV, ir al inicio"><svg viewBox="-6 -104 984 226" width="226" height="52" aria-hidden="true"><mask id="g" maskUnits="userSpaceOnUse" x="-6" y="-104" width="984" height="226"><path fill="#fff" d="M-6 -104h984v226H-6z"/><g fill="#000" stroke="#000" stroke-width="9" stroke-linejoin="round" transform="translate(66 -20)"><path d="M738.0 -35.5C719.4 -16.6 693.5 -0.3 696.7 18.1C700.3 -8.7 707.4 -35.2 724.0 -52.5Z"/><path d="M765.5 8.2C753.0 29.8 733.0 50.5 739.9 66.3C737.1 41.2 737.5 15.4 748.5 -4.2Z"/><path d="M849.5 60.2C838.0 80.5 808.9 92.4 785.8 85.6C805.7 78.5 822.3 66.2 832.5 47.8Z"/><path d="M780.8 -35.8L780.2 -35.3L779.3 -34.6L778.1 -33.8L776.7 -32.8L775.2 -31.7L773.6 -30.5L772.0 -29.3L770.4 -28.1L768.8 -26.9L767.3 -25.7L765.9 -24.5L764.5 -23.4L763.3 -22.3L762.1 -21.2L761.0 -20.2L760.0 -19.3L759.1 -18.4L758.2 -17.6L757.3 -16.8L756.4 -15.9L755.5 -15.1L754.7 -14.3L754.1 -13.6L753.5 -13.1L753.1 -12.7L752.8 -12.5L752.6 -12.3L769.4 0.3L769.7 -0.2L770.0 -0.8L770.2 -1.3L770.4 -1.8L770.6 -2.3L770.8 -2.8L771.0 -3.3L771.3 -3.8L771.8 -4.4L772.5 -5.1L773.2 -6.0L774.0 -6.8L774.9 -7.7L775.8 -8.6L776.7 -9.3L777.5 -10.0L778.4 -10.6L779.2 -11.1L780.2 -11.4L781.4 -11.8L782.8 -12.2L784.4 -12.6L785.9 -12.9L787.4 -13.3L788.9 -13.6L790.2 -13.9L791.2 -14.2Z"/><path d="M869.5 -13.1L868.7 -14.1L867.6 -15.4L866.4 -17.0L864.9 -18.8L863.2 -20.8L861.3 -22.8L859.2 -24.8L857.0 -26.8L854.8 -28.5L852.6 -30.0L850.2 -31.5L847.6 -33.0L844.9 -34.5L841.9 -36.0L838.9 -37.5L835.8 -38.8L832.5 -40.0L829.1 -41.1L825.6 -41.8L822.3 -42.2L819.1 -42.3L816.1 -42.3L813.3 -42.1L810.8 -41.9L808.6 -41.7L806.7 -41.5L805.0 -41.5L803.1 -41.4L801.0 -41.3L799.1 -41.2L797.4 -41.0L795.9 -40.9L794.5 -40.8L793.5 -40.7L792.8 -40.7L792.3 -40.7L797.7 -15.3L798.5 -15.6L799.6 -16.0L800.5 -16.4L801.4 -16.8L802.4 -17.2L803.4 -17.7L804.4 -18.0L805.6 -18.3L807.0 -18.5L808.9 -18.8L811.0 -19.0L813.0 -19.3L815.0 -19.5L816.9 -19.6L818.6 -19.6L820.2 -19.5L821.6 -19.3L822.9 -18.9L824.3 -18.4L826.0 -17.5L827.9 -16.3L830.0 -14.9L832.2 -13.4L834.4 -11.9L836.7 -10.3L839.0 -8.8L841.2 -7.5L843.2 -6.4L845.3 -5.4L847.5 -4.3L849.6 -3.3L851.8 -2.2L853.8 -1.2L855.6 -0.3L857.2 0.5L858.5 1.1Z"/><path d="M867.7 -11.5L867.0 -10.5L866.1 -9.2L865.0 -7.7L863.7 -6.1L862.5 -4.3L861.2 -2.6L859.9 -0.8L858.8 0.9L857.8 2.4L856.9 3.9L856.1 5.6L855.2 7.3L854.4 9.1L853.5 10.9L852.7 12.8L851.8 14.7L850.9 16.5L850.0 18.3L849.1 20.1L848.2 21.8L847.3 23.6L846.5 25.3L845.6 26.9L844.8 28.4L844.1 29.9L843.3 31.1L842.7 32.2L842.0 33.1L841.4 33.9L840.8 34.6L840.1 35.2L839.5 35.8L838.9 36.3L838.4 36.8L837.8 37.4L837.4 37.9L856.6 52.1L856.8 51.8L857.1 51.3L857.4 50.6L857.9 49.7L858.5 48.7L859.1 47.6L859.8 46.4L860.5 45.2L861.3 43.8L862.2 42.4L863.1 40.9L864.0 39.4L864.9 37.8L865.9 36.2L867.0 34.6L868.0 32.9L869.0 31.3L870.0 29.7L871.0 28.1L872.1 26.5L873.3 24.8L874.6 23.1L875.8 21.3L877.0 19.5L878.2 17.6L879.2 15.6L880.2 13.6L881.0 11.4L881.7 9.1L882.3 6.7L882.8 4.4L883.2 2.1L883.6 0.0L883.8 -1.8L884.1 -3.3L884.3 -4.5Z"/></g></mask><g fill="#ffffff"><path d="M0 0H40C62 0 73 11 73 31.500C73 46 67 55 56 60L76 100H50L33 64H23V100H0ZM23 21V44H38C46 44 49.500 40 49.500 32.500S46 21 38 21Z"/><path transform="translate(80)" d="M27 0H53L80 100H55L51 82H29L25 100H0ZM34 62H46L40 34Z"/><path transform="translate(169)" d="M0 0H40C62 0 73 12 73 33S62 66 40 66H23V100H0ZM23 21V46H38C46 46 49.500 41 49.500 33.500S46 21 38 21Z"/><path transform="translate(244)" d="M0 0H68V22H45V100H23V22H0Z"/><path transform="translate(318)" d="M40 -1C66 -1 81 19 81 50S66 101 40 101S-1 81 -1 50S14 -1 40 -1ZM40 21C28 21 23 31 23 50S28 79 40 79S57 69 57 50S52 21 40 21Z"/><path transform="translate(410)" d="M0 0H40C62 0 73 11 73 31.500C73 46 67 55 56 60L76 100H50L33 64H23V100H0ZM23 21V44H38C46 44 49.500 40 49.500 32.500S46 21 38 21Z"/></g><g mask="url(#g)" fill="#a8ff1a"><path d="M503 40L556 -38V-6L529 40L556 86V118Z"/><g transform="translate(43 0)"><path transform="translate(530)" d="M0 0H36C62 0 76 18 76 50S62 100 36 100H0ZM23 21V79H35C47 79 52 69 52 50S47 21 35 21Z"/><path transform="translate(619)" d="M0 0H60V21H23V39.500H55V60.500H23V79H60V100H0Z"/><path transform="translate(686)" d="M0 0H25L40 66L55 0H80L53 100H27Z"/></g></g><g transform="translate(66 -20)"><g class="grip"><g class="foot"><path fill="#a8ff1a" d="M905 50L852 128L852 96L881 52L853 10L872 -8Z"/><path fill="#a8ff1a" d="M877.3 3.9L876.9 2.4L876.5 0.4L875.9 -2.0L875.1 -4.9L874.3 -8.0L873.3 -11.2L872.1 -14.5L870.8 -17.8L869.2 -21.1L867.3 -24.2L865.2 -27.3L863.1 -30.1L861.0 -32.8L858.9 -35.3L857.0 -37.6L855.4 -39.6L854.1 -41.1L853.2 -42.2L826.8 -17.8L828.1 -16.5L829.8 -15.0L831.7 -13.3L833.7 -11.5L835.7 -9.6L837.8 -7.7L839.7 -5.8L841.4 -4.2L842.8 -2.9L844.2 -1.5L845.8 0.3L847.6 2.3L849.4 4.5L851.1 6.7L852.8 8.9L854.3 10.9L855.7 12.7L856.7 14.1Z"/><path fill="#a8ff1a" d="M870.3 -19.6L869.7 -20.9L868.9 -22.7L867.9 -25.0L866.7 -27.7L865.3 -30.6L863.8 -33.6L862.0 -36.7L859.9 -39.7L857.8 -42.6L855.6 -45.1L853.2 -47.6L850.7 -50.1L847.9 -52.7L845.0 -55.2L842.0 -57.6L838.9 -60.0L835.6 -62.2L832.2 -64.3L828.6 -66.2L824.9 -67.8L821.3 -69.1L817.7 -70.2L814.2 -71.2L810.9 -72.1L807.9 -72.9L805.1 -73.5L802.6 -74.2L800.0 -74.9L797.3 -75.4L794.8 -75.8L792.6 -76.2L790.6 -76.4L788.9 -76.6L787.6 -76.7L786.9 -76.9L786.3 -77.0L785.7 -51.0L786.9 -51.1L788.3 -51.3L789.5 -51.5L790.6 -51.7L791.8 -51.9L793.0 -52.1L794.3 -52.1L795.7 -52.1L797.4 -51.8L799.6 -51.3L802.2 -50.6L804.9 -49.9L807.7 -49.1L810.4 -48.1L813.1 -47.1L815.6 -46.0L817.9 -44.9L819.8 -43.7L821.7 -42.3L823.8 -40.6L825.8 -38.7L827.9 -36.6L830.1 -34.3L832.2 -32.0L834.2 -29.7L836.3 -27.4L838.2 -25.4L840.0 -23.6L841.9 -21.7L843.8 -19.6L845.8 -17.5L847.7 -15.3L849.4 -13.3L851.1 -11.5L852.5 -9.8L853.7 -8.4Z"/><path fill="#a8ff1a" d="M775.8 -76.4L774.9 -76.2L773.5 -75.8L771.7 -75.4L769.7 -74.9L767.4 -74.4L765.0 -73.8L762.5 -73.1L759.9 -72.4L757.4 -71.7L755.0 -70.8L752.7 -69.9L750.4 -68.9L748.2 -68.0L746.2 -67.0L744.2 -66.1L742.4 -65.3L740.8 -64.5L739.4 -63.9L738.0 -63.2L736.6 -62.5L735.3 -61.9L734.2 -61.3L733.3 -60.7L732.5 -60.3L731.9 -60.0L731.7 -59.9L731.5 -59.9L744.5 -42.1L745.0 -42.6L745.5 -43.1L745.9 -43.6L746.1 -44.0L746.4 -44.3L746.7 -44.7L747.2 -45.1L747.7 -45.6L748.6 -46.1L749.8 -46.8L751.3 -47.6L752.9 -48.5L754.6 -49.3L756.3 -50.2L758.0 -50.9L759.7 -51.6L761.3 -52.1L762.6 -52.3L764.0 -52.5L765.6 -52.5L767.5 -52.4L769.5 -52.3L771.5 -52.1L773.4 -51.9L775.2 -51.7L776.8 -51.6L778.2 -51.6Z"/><path fill="#a8ff1a" d="M869.5 -13.1L868.7 -14.1L867.6 -15.4L866.4 -17.0L864.9 -18.8L863.2 -20.8L861.3 -22.8L859.2 -24.8L857.0 -26.8L854.8 -28.5L852.6 -30.0L850.2 -31.5L847.6 -33.0L844.9 -34.5L841.9 -36.0L838.9 -37.5L835.8 -38.8L832.5 -40.0L829.1 -41.1L825.6 -41.8L822.3 -42.2L819.1 -42.3L816.1 -42.3L813.3 -42.1L810.8 -41.9L808.6 -41.7L806.7 -41.5L805.0 -41.5L803.1 -41.4L801.0 -41.3L799.1 -41.2L797.4 -41.0L795.9 -40.9L794.5 -40.8L793.5 -40.7L792.8 -40.7L792.3 -40.7L797.7 -15.3L798.5 -15.6L799.6 -16.0L800.5 -16.4L801.4 -16.8L802.4 -17.2L803.4 -17.7L804.4 -18.0L805.6 -18.3L807.0 -18.5L808.9 -18.8L811.0 -19.0L813.0 -19.3L815.0 -19.5L816.9 -19.6L818.6 -19.6L820.2 -19.5L821.6 -19.3L822.9 -18.9L824.3 -18.4L826.0 -17.5L827.9 -16.3L830.0 -14.9L832.2 -13.4L834.4 -11.9L836.7 -10.3L839.0 -8.8L841.2 -7.5L843.2 -6.4L845.3 -5.4L847.5 -4.3L849.6 -3.3L851.8 -2.2L853.8 -1.2L855.6 -0.3L857.2 0.5L858.5 1.1Z"/><path fill="#a8ff1a" d="M780.8 -35.8L780.2 -35.3L779.3 -34.6L778.1 -33.8L776.7 -32.8L775.2 -31.7L773.6 -30.5L772.0 -29.3L770.4 -28.1L768.8 -26.9L767.3 -25.7L765.9 -24.5L764.5 -23.4L763.3 -22.3L762.1 -21.2L761.0 -20.2L760.0 -19.3L759.1 -18.4L758.2 -17.6L757.3 -16.8L756.4 -15.9L755.5 -15.1L754.7 -14.3L754.1 -13.6L753.5 -13.1L753.1 -12.7L752.8 -12.5L752.6 -12.3L769.4 0.3L769.7 -0.2L770.0 -0.8L770.2 -1.3L770.4 -1.8L770.6 -2.3L770.8 -2.8L771.0 -3.3L771.3 -3.8L771.8 -4.4L772.5 -5.1L773.2 -6.0L774.0 -6.8L774.9 -7.7L775.8 -8.6L776.7 -9.3L777.5 -10.0L778.4 -10.6L779.2 -11.1L780.2 -11.4L781.4 -11.8L782.8 -12.2L784.4 -12.6L785.9 -12.9L787.4 -13.3L788.9 -13.6L790.2 -13.9L791.2 -14.2Z"/><path fill="#a8ff1a" d="M867.7 -11.5L867.0 -10.5L866.1 -9.2L865.0 -7.7L863.7 -6.1L862.5 -4.3L861.2 -2.6L859.9 -0.8L858.8 0.9L857.8 2.4L856.9 3.9L856.1 5.6L855.2 7.3L854.4 9.1L853.5 10.9L852.7 12.8L851.8 14.7L850.9 16.5L850.0 18.3L849.1 20.1L848.2 21.8L847.3 23.6L846.5 25.3L845.6 26.9L844.8 28.4L844.1 29.9L843.3 31.1L842.7 32.2L842.0 33.1L841.4 33.9L840.8 34.6L840.1 35.2L839.5 35.8L838.9 36.3L838.4 36.8L837.8 37.4L837.4 37.9L856.6 52.1L856.8 51.8L857.1 51.3L857.4 50.6L857.9 49.7L858.5 48.7L859.1 47.6L859.8 46.4L860.5 45.2L861.3 43.8L862.2 42.4L863.1 40.9L864.0 39.4L864.9 37.8L865.9 36.2L867.0 34.6L868.0 32.9L869.0 31.3L870.0 29.7L871.0 28.1L872.1 26.5L873.3 24.8L874.6 23.1L875.8 21.3L877.0 19.5L878.2 17.6L879.2 15.6L880.2 13.6L881.0 11.4L881.7 9.1L882.3 6.7L882.8 4.4L883.2 2.1L883.6 0.0L883.8 -1.8L884.1 -3.3L884.3 -4.5Z"/></g><g class="talons"><path fill="#ff5a1f" d="M738.0 -35.5C719.4 -16.6 693.5 -0.3 696.7 18.1C700.3 -8.7 707.4 -35.2 724.0 -52.5Z"/><path fill="#ff5a1f" d="M765.5 8.2C753.0 29.8 733.0 50.5 739.9 66.3C737.1 41.2 737.5 15.4 748.5 -4.2Z"/><path fill="#ff5a1f" d="M849.5 60.2C838.0 80.5 808.9 92.4 785.8 85.6C805.7 78.5 822.3 66.2 832.5 47.8Z"/></g></g></g></svg></a>
+            <nav class="nav-links" aria-label="Navegación principal">
+                <a href="/servicios.html">Servicios</a>
+                <a href="/proyectos.html">Proyectos</a>
+                <a href="/proceso.html">Proceso</a>
+                <a href="/nosotros.html">Nosotros</a>
+                <a href="/preguntas-frecuentes.html">Preguntas</a>
+                <a href="/contacto.html" class="btn btn-small">Contacto</a>
+            </nav>
+            <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span></button>
         </div>
+    </header>
+    <nav class="mobile-menu" id="mobile-menu" aria-label="Menú móvil">
+        <ul>
+            <li><a href="/">Inicio</a></li>
+            <li><a href="/servicios.html">Servicios</a></li>
+            <li><a href="/proyectos.html">Proyectos</a></li>
+            <li><a href="/proceso.html">Proceso</a></li>
+            <li><a href="/nosotros.html">Nosotros</a></li>
+            <li><a href="/preguntas-frecuentes.html">Preguntas</a></li>
+            <li><a href="/contacto.html">Contacto</a></li>
+        </ul>
+        <p class="soft"><a href="https://wa.me/593959197488" target="_blank" rel="noopener">WhatsApp +593 95 919 7488</a><br>Guayaquil, Ecuador</p>
     </nav>
 
-    <main style="max-width: 900px; margin: 120px auto 60px; padding: 0 20px; line-height: 1.8;">
-        <h1 class="headline" style="font-size: 32px; margin-bottom: 20px;">Política de Cookies</h1>
-        <p class="terminal-text" style="margin-bottom: 40px;">&gt;_Transparencia sobre el almacenamiento local y métricas de rendimiento.</p>
+    <main id="contenido" tabindex="-1">
+        <div class="wrap legal">
+            <nav class="legal-nav" aria-label="Documentos legales">
+                <ul>
+                    <li><a href="/privacidad.html">Política de privacidad</a></li>
+                    <li><a href="/terminos.html">Términos y condiciones</a></li>
+                    <li><a href="/cookies.html" aria-current="page">Política de cookies</a></li>
+                    <li><a href="/aviso-legal.html">Aviso legal</a></li>
+                </ul>
+            </nav>
+            <article>
+                <h1>Política de Cookies</h1>
+                <p class="lead">Transparencia sobre el almacenamiento local y métricas de rendimiento.</p>
 
-        <section style="margin-bottom: 35px;">
-            <h2 style="color: var(--text-primary); font-size: 20px; margin-bottom: 10px;">1. ¿Qué son las cookies y el almacenamiento local?</h2>
-            <p style="color: var(--text-secondary);">Las cookies son pequeños archivos de texto que los sitios web almacenan en el dispositivo del usuario al visitarlos. En Raptor Devs utilizamos tanto cookies tradicionales como tecnologías modernas de almacenamiento local (como <code>localStorage</code>) en su navegador para garantizar el correcto funcionamiento técnico de nuestra infraestructura web y analizar patrones de tráfico anónimos.</p>
-        </section>
+                <section>
+                    <h2>1. ¿Qué son las cookies y el almacenamiento local?</h2>
+                    <p>Las cookies son pequeños archivos de texto que los sitios web almacenan en el dispositivo del usuario al visitarlos. En RAPTOR DEV utilizamos tanto cookies tradicionales como tecnologías modernas de almacenamiento local (como <code>localStorage</code>) en su navegador para garantizar el correcto funcionamiento técnico de nuestra infraestructura web y analizar patrones de tráfico anónimos.</p>
+                </section>
 
-        <section style="margin-bottom: 35px;">
-            <h2 style="color: var(--text-primary); font-size: 20px; margin-bottom: 10px;">2. Tipos de tecnologías que implementamos</h2>
-            <p style="color: var(--text-secondary);">Nuestra arquitectura web utiliza exclusivamente las siguientes categorías:</p>
-            <ul class="apple-bullets" style="margin-top: 10px;">
-                <li><strong>Tecnologías Estrictamente Necesarias:</strong> Usamos <code>localStorage</code> para recordar sus preferencias de privacidad (por ejemplo, si ya hizo clic en "Aceptar" en nuestro banner de cookies), evitando así mostrarle el aviso repetidamente. No recopilan datos personales y son esenciales para una buena experiencia de usuario (UX).</li>
-                <li><strong>Cookies de Analítica y Rendimiento:</strong> Hemos integrado <strong>Google Analytics 4 (GA4)</strong> para entender cómo interactúan los usuarios con nuestro portal. Estas cookies miden métricas como el tiempo de carga, páginas visitadas y tasas de interacción. La información es agregada y procesada de forma anónima, ayudándonos a optimizar nuestros servidores y código.</li>
-            </ul>
-        </section>
+                <section>
+                    <h2>2. Tipos de tecnologías que implementamos</h2>
+                    <p>Nuestra arquitectura web utiliza exclusivamente las siguientes categorías:</p>
+                    <ul class="claw-list">
+                        <li><strong>Tecnologías Estrictamente Necesarias:</strong> Usamos <code>localStorage</code> para recordar sus preferencias de privacidad (si aceptó o rechazó la analítica en nuestro aviso de cookies), evitando así mostrarle el aviso repetidamente. No recopilan datos personales y son esenciales para una buena experiencia de usuario (UX).</li>
+                        <li><strong>Cookies de Analítica y Rendimiento:</strong> Hemos integrado <strong>Google Analytics 4 (GA4)</strong> para entender cómo interactúan los usuarios con nuestro portal. Se activan únicamente si usted las acepta, y puede cambiar su decisión en "Configurar cookies", al pie de cada página. Miden métricas como el tiempo de carga, páginas visitadas y tasas de interacción. La información es agregada y procesada de forma anónima, ayudándonos a optimizar nuestros servidores y código.</li>
+                    </ul>
+                </section>
 
-        <section style="margin-bottom: 35px;">
-            <h2 style="color: var(--text-primary); font-size: 20px; margin-bottom: 10px;">3. Gestión y Desactivación de Cookies</h2>
-            <p style="color: var(--text-secondary);">Como usuario, usted tiene el control total sobre su navegador. Puede configurar su software para bloquear, restringir o eliminar las cookies en cualquier momento. A continuación, le proporcionamos enlaces a la documentación oficial de los navegadores más utilizados para gestionar estos ajustes:</p>
-            <ul style="color: var(--text-secondary); margin-left: 20px; margin-top: 10px; list-style-type: square;">
-                <li style="margin-bottom: 8px;"><strong>Google Chrome:</strong> Configuración &gt; Privacidad y seguridad &gt; Cookies y otros datos de sitios.</li>
-                <li style="margin-bottom: 8px;"><strong>Mozilla Firefox:</strong> Opciones &gt; Privacidad &amp; Seguridad &gt; Cookies y datos del sitio.</li>
-                <li style="margin-bottom: 8px;"><strong>Safari (Apple):</strong> Preferencias &gt; Privacidad &gt; Bloquear todas las cookies.</li>
-            </ul>
-            <p style="color: var(--text-secondary); margin-top: 10px;">Tenga en cuenta que al deshabilitar el almacenamiento local, es posible que el banner de consentimiento de cookies le aparezca en cada visita, ya que el sistema no tendrá dónde guardar su preferencia.</p>
-        </section>
+                <section>
+                    <h2>3. Gestión y Desactivación de Cookies</h2>
+                    <p>Como usuario, usted tiene el control total sobre su navegador. Puede configurar su software para bloquear, restringir o eliminar las cookies en cualquier momento. A continuación, le proporcionamos enlaces a la documentación oficial de los navegadores más utilizados para gestionar estos ajustes:</p>
+                    <ul class="claw-list">
+                        <li><strong>Google Chrome:</strong> Configuración &gt; Privacidad y seguridad &gt; Cookies y otros datos de sitios.</li>
+                        <li><strong>Mozilla Firefox:</strong> Opciones &gt; Privacidad &amp; Seguridad &gt; Cookies y datos del sitio.</li>
+                        <li><strong>Safari (Apple):</strong> Preferencias &gt; Privacidad &gt; Bloquear todas las cookies.</li>
+                    </ul>
+                    <p>Tenga en cuenta que al deshabilitar el almacenamiento local, es posible que el banner de consentimiento de cookies le aparezca en cada visita, ya que el sistema no tendrá dónde guardar su preferencia.</p>
+                </section>
 
-        <section style="margin-bottom: 35px;">
-            <h2 style="color: var(--text-primary); font-size: 20px; margin-bottom: 10px;">4. Cambios en la Política</h2>
-            <p style="color: var(--text-secondary);">Raptor Devs se reserva el derecho de actualizar esta Política de Cookies en función de nuevas exigencias técnicas, legislativas (LOPDP) o de infraestructura de red. Cualquier modificación será publicada de forma visible en esta misma dirección URL.</p>
-        </section>
+                <section>
+                    <h2>4. Cambios en la Política</h2>
+                    <p>RAPTOR DEV se reserva el derecho de actualizar esta Política de Cookies en función de nuevas exigencias técnicas, legislativas (LOPDP) o de infraestructura de red. Cualquier modificación será publicada de forma visible en esta misma dirección URL.</p>
+                </section>
+
+            </article>
+        </div>
     </main>
+
+    <footer class="site-footer on-ink">
+        <div class="wrap">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="/" class="logo" aria-label="RAPTOR DEV, ir al inicio"><img src="/assets/logo-fondo-oscuro.svg" alt="RAPTOR DEV" width="226" height="52" loading="lazy"></a>
+                    <p>Desarrollo web y software a medida en Guayaquil, Ecuador.</p>
+                </div>
+                <div>
+                    <h2>Servicios</h2>
+                    <ul>
+                    <li><a href="/servicios/landing-pages.html">Landing pages</a></li>
+                    <li><a href="/servicios/paginas-web.html">Páginas web</a></li>
+                    <li><a href="/servicios/catalogos-digitales.html">Catálogos digitales</a></li>
+                    <li><a href="/servicios/software-a-medida.html">Software a medida</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h2>Empresa</h2>
+                    <ul>
+                    <li><a href="/proyectos.html">Proyectos</a></li>
+                    <li><a href="/proceso.html">Proceso</a></li>
+                    <li><a href="/nosotros.html">Nosotros</a></li>
+                    <li><a href="/preguntas-frecuentes.html">Preguntas</a></li>
+                    <li><a href="/contacto.html">Contacto</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h2>Legal</h2>
+                    <ul>
+                    <li><a href="/privacidad.html">Política de privacidad</a></li>
+                    <li><a href="/terminos.html">Términos y condiciones</a></li>
+                    <li><a href="/cookies.html">Política de cookies</a></li>
+                    <li><a href="/aviso-legal.html">Aviso legal</a></li>
+                    </ul>
+                </div>
+                <address class="footer-contact" style="font-style: normal">
+                    <h2>Contacto directo</h2>
+                    <p>Guayaquil, Ecuador</p>
+                    <a href="mailto:contacto@raptordevecu.com">contacto@raptordevecu.com</a><br>
+                    <a href="https://wa.me/593959197488" target="_blank" rel="noopener">WhatsApp +593 95 919 7488</a>
+                </address>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 RAPTOR DEV. Todos los derechos reservados.</p>
+                <button type="button" class="link-button" data-open-cookies>Configurar cookies</button>
+            </div>
+        </div>
+    </footer>
+
+    <div id="cookie-banner" class="cookie-banner on-ink" role="region" aria-label="Aviso de cookies">
+        <p>¿Nos permites usar cookies de analítica para saber qué páginas son útiles? Sin tu permiso no se cargan. <a href="/cookies.html">Política de cookies</a></p>
+        <div class="actions">
+            <button class="btn btn-small" type="button" data-consent="si">Aceptar</button>
+            <button class="btn btn-small btn-ghost" type="button" data-consent="no">Rechazar</button>
+        </div>
+    </div>
 </body>
 </html>
